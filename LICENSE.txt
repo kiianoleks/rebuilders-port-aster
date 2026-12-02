@@ -1,0 +1,14 @@
+Rebuilders: Port Aster - prototype (browser game and print-and-play files)
+Copyright (c) 2026 Oleksandr Kiian. All rights reserved.
+
+You may play this prototype in your browser and print the print-and-play files
+for personal, non-commercial use and for playtesting, and you may share the
+link to this page.
+
+You may not sell, republish, modify for redistribution, or use the game, its
+rules, text, names, world or code in a commercial product without written
+permission from the copyright holder.
+
+"Rebuilders: Port Aster", its world, characters and card texts are original
+work. This is an unfinished prototype without final art, provided "as is",
+without warranty of any kind.

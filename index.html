@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rebuilders: Port Aster (prototype)</title>
+<meta name="description" content="Rebuilders: Port Aster - a cooperative game about rebuilding a city after the night everything broke. Free browser prototype, 1-5 players, hot-seat.">
+<meta name="author" content="Oleksandr Kiian">
+<link rel="stylesheet" href="style.css">
+<script>
+/* collects page errors so that ?selfcheck=1 can report them */
+window.__errs = [];
+window.addEventListener('error', function (e) { window.__errs.push('error: ' + e.message + ' (' + (e.filename || '').split('/').pop() + ':' + e.lineno + ')'); });
+window.addEventListener('unhandledrejection', function (e) { window.__errs.push('promise: ' + (e.reason && e.reason.message || e.reason)); });
+(function () { var ce = console.error; console.error = function () { window.__errs.push('console.error: ' + Array.prototype.join.call(arguments, ' ')); ce.apply(console, arguments); }; })();
+</script>
+</head>
+<body>
+<div id="app"></div>
+<div id="modal-root"></div>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+<noscript>This prototype needs JavaScript.</noscript>
+<script>window.REBUILDERS_PUBLIC = true; window.REBUILDERS_CONTACT = "partners@eurobridge.online";</script>
+<script src="cards.js"></script>
+<script src="engine.js"></script>
+<script src="ui.js"></script>
+</body>
+</html>
